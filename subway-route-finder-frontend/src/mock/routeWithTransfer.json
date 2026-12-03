@@ -1,0 +1,21 @@
+{
+  "totalTime": 32,
+  "totalStops": 12,
+  "path": [
+    { "station": "수원", "line": "1호선" },
+    { "station": "화서", "line": "1호선" },
+    { "station": "성균관대", "line": "1호선" },
+    { "station": "의왕", "line": "1호선" },
+    { "station": "당정", "line": "1호선" },
+    { "station": "군포", "line": "1호선" },
+    { "station": "금정", "line": "1호선" },
+    { "station": "금정", "line": "4호선" },
+    { "station": "범계", "line": "4호선" },
+    { "station": "평촌", "line": "4호선" },
+    { "station": "인덕원", "line": "4호선" },
+    { "station": "사당", "line": "4호선" }
+  ],
+  "transfers": [
+    { "station": "금정", "from": "1호선", "to": "4호선" }
+  ]
+}
